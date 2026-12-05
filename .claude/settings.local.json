@@ -15,7 +15,9 @@
       "Bash(python3 -c \"from app.api.routes import digital_key; print\\('import ok'\\)\")",
       "Bash(.venv/bin/python -c ' *)",
       "Read(//home/mperugini/tcc/portotipo-front/causplock-frontend/**)",
-      "Bash(npx tsc *)"
+      "Bash(npx tsc *)",
+      "Bash(cd /home/mperugini/tcc && grep -rn \"Banco de dados indispon\" portotipo-front flike-backend-api 2>/dev/null)",
+      "Bash(mysqldump -h localhost -P 3306 -u admin -p flike)"
     ]
   }
 }
